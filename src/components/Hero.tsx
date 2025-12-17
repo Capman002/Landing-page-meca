@@ -122,7 +122,7 @@ export const Hero = () => {
             {/* Image */}
             <div className="flex-1 relative mx-4 mb-3 overflow-hidden rounded-sm">
               <img
-                src="/predio-if.jpeg"
+                src="/predio-if.avif"
                 alt="Prédio IFC Rio do Sul"
                 className="absolute inset-0 w-full h-full object-cover opacity-80"
               />
