@@ -1,34 +1,65 @@
-import { MousePointer2 } from "lucide-react";
+import { motion } from "framer-motion";
+import { ArrowRight } from "lucide-react";
 import { colors } from "../styles/colors";
 
 export const FinalCTA = () => {
   return (
-    <section className="bg-zinc-950 py-16 md:py-32 px-4 md:px-6 border-t border-zinc-900 text-center relative overflow-hidden">
-      <div className="absolute inset-0 z-0">
-        <div
-          className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[400px] md:w-[800px] h-[400px] md:h-[800px] blur-[100px] md:blur-[150px] rounded-full"
-          style={{ backgroundColor: `${colors.primary.DEFAULT} / 0.1` }}
-        />
-      </div>
+    <section className="relative bg-zinc-950 py-24 md:py-32 px-4 md:px-6 border-t border-zinc-900 overflow-hidden">
+      {/* Background Tech */}
+      <div
+        className="absolute inset-0 opacity-[0.03] pointer-events-none"
+        style={{
+          backgroundImage: `linear-gradient(${colors.primary.DEFAULT} 1px, transparent 1px), linear-gradient(90deg, ${colors.primary.DEFAULT} 1px, transparent 1px)`,
+          backgroundSize: "100px 100px",
+        }}
+      />
 
-      <div className="max-w-2xl mx-auto relative z-10">
-        <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-7xl font-bold text-white mb-6 md:mb-8 tracking-tighter leading-tight">
-          PRONTO PARA <br /> O FUTURO?
-        </h2>
+      <div className="max-w-4xl mx-auto relative z-10 text-center">
+        {/* Main Content */}
+        <motion.div
+          initial={{ opacity: 0, scale: 0.95 }}
+          whileInView={{ opacity: 1, scale: 1 }}
+          viewport={{ once: true }}
+        >
+          <div className="inline-block mb-6">
+            <span className="py-1 px-3 rounded-full border border-primary/30 bg-primary/10 text-primary text-xs font-mono tracking-widest uppercase">
+              Edital 42/2026
+            </span>
+          </div>
 
-        <div className="inline-flex flex-col gap-4 w-full max-w-md px-4 md:px-0">
-          <a
-            href="https://candidato.ifc.edu.br/"
-            target="_blank"
-            className="w-full bg-white text-black hover:bg-zinc-200 font-bold py-4 md:py-5 px-6 md:px-8 text-base md:text-lg transition-colors flex items-center justify-center gap-3"
-          >
-            <MousePointer2 className="w-4 h-4 md:w-5 md:h-5" />
-            INSCRIÇÃO OFICIAL
-          </a>
-          <p className="text-zinc-500 text-[10px] md:text-xs font-mono mt-2 md:mt-4">
-            *VOCÊ SERÁ REDIRECIONADO AO PORTAL GOV DO IFC
+          <h2 className="text-4xl md:text-6xl lg:text-7xl font-black text-white mb-8 tracking-tighter leading-none">
+            PROTOCOLO DE <br />
+            <span className="text-transparent bg-clip-text bg-gradient-to-r from-zinc-500 to-white">
+              ADMISSÃO
+            </span>
+          </h2>
+
+          <p className="max-w-2xl mx-auto text-zinc-400 text-lg mb-12 leading-relaxed">
+            Sua formação em Engenharia Mecatrônica começa agora. Acesse o portal
+            oficial e garanta sua participação no processo seletivo.
           </p>
-        </div>
+
+          <div className="flex flex-col items-center gap-6">
+            <motion.a
+              href="https://candidato.ifc.edu.br/"
+              target="_blank"
+              whileHover={{ scale: 1.02 }}
+              whileTap={{ scale: 0.98 }}
+              className="group relative inline-flex items-center justify-center gap-4 bg-primary text-black font-bold text-lg px-12 py-6 rounded-xl overflow-hidden transition-all hover:bg-primary-light hover:shadow-[0_0_40px_-10px_var(--color-primary)]"
+            >
+              <div className="absolute inset-0 bg-white/20 translate-y-full group-hover:translate-y-0 transition-transform duration-300 ease-out" />
+              <span className="relative z-10 flex items-center gap-3">
+                INICIAR INSCRIÇÃO
+                <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
+              </span>
+            </motion.a>
+
+            <div className="flex items-center gap-2 text-[10px] text-zinc-600 font-mono bg-zinc-900/80 px-4 py-2 rounded-full border border-zinc-800">
+              <div className="w-1.5 h-1.5 rounded-full bg-green-500 animate-pulse" />
+              REDIRECIONAMENTO SEGURO AO PORTAL GOV.BR
+            </div>
+          </div>
+        </motion.div>
       </div>
     </section>
   );

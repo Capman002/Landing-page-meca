@@ -7,7 +7,6 @@ import {
   Faculty,
   FAQ,
   FinalCTA,
-  NexusTerminal,
   Footer,
 } from "./components";
 
@@ -22,7 +21,6 @@ export default function App() {
       <Faculty />
       <FAQ />
       <FinalCTA />
-      <NexusTerminal />
       <Footer />
     </main>
   );

@@ -439,6 +439,7 @@ export const Curriculum = () => {
         )}
 
         {/* Optativas Section */}
+        {/* Optativas Section */}
         <div className="mt-12 md:mt-16 pt-8 border-t border-zinc-800">
           <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-6">
             <div>
@@ -454,20 +455,54 @@ export const Curriculum = () => {
             </div>
           </div>
 
-          <div className="flex flex-wrap gap-2">
+          {/* Desktop View: Infinite Technical Marquee */}
+          <div className="hidden md:flex relative overflow-hidden mask-linear-fade py-2">
+            {/* Gradient Masks */}
+            <div className="absolute left-0 top-0 bottom-0 w-24 bg-gradient-to-r from-zinc-950 to-transparent z-10" />
+            <div className="absolute right-0 top-0 bottom-0 w-24 bg-gradient-to-l from-zinc-950 to-transparent z-10" />
+
+            <motion.div
+              className="flex gap-3 w-max"
+              animate={{ x: ["0%", "-50%"] }}
+              transition={{
+                repeat: Infinity,
+                ease: "linear",
+                duration: 40,
+              }}
+              style={{ x: 0 }}
+            >
+              {[
+                ...disciplinasOptativas,
+                ...disciplinasOptativas,
+                ...disciplinasOptativas,
+                ...disciplinasOptativas,
+              ].map((disc, i) => (
+                <div
+                  key={i}
+                  className="flex items-center gap-3 px-4 py-2.5 bg-zinc-900/50 border border-zinc-800 rounded text-sm text-zinc-400 whitespace-nowrap hover:border-primary/50 hover:bg-zinc-900 hover:text-white transition-all duration-300 group"
+                >
+                  <span className="text-[10px] font-mono text-zinc-700 group-hover:text-primary/70 transition-colors">
+                    OPT-{String((i % 9) + 1).padStart(2, "0")}
+                  </span>
+                  <span className="font-medium">{disc}</span>
+                </div>
+              ))}
+            </motion.div>
+          </div>
+
+          {/* Mobile View: Wrapped Grid (Preserved Layout, Updated Style) */}
+          <div className="flex md:hidden flex-wrap gap-2">
             {disciplinasOptativas.map((disc, i) => (
-              <motion.span
+              <span
                 key={i}
-                initial={{ opacity: 0, scale: 0.9 }}
-                whileInView={{ opacity: 1, scale: 1 }}
-                viewport={{ once: true }}
-                transition={{ delay: i * 0.03 }}
-                className="px-3 py-1.5 bg-zinc-900 border border-zinc-800 rounded-full text-xs text-zinc-400 hover:text-white hover:border-zinc-600 transition-colors cursor-default"
+                className="px-3 py-2 bg-zinc-900 border border-zinc-800 rounded text-xs text-zinc-400"
               >
                 {disc}
-              </motion.span>
+              </span>
             ))}
-            <span className="px-3 py-1.5 text-xs text-zinc-600">e mais...</span>
+            <span className="px-3 py-2 text-xs text-zinc-600 font-mono flex items-center">
+              + 16 OUTRAS
+            </span>
           </div>
         </div>
       </div>

@@ -74,7 +74,6 @@ export const Navbar = () => {
             <ExternalArrow className="group-hover:-translate-y-0.5 group-hover:translate-x-0.5 transition-transform" />
           </a>
         </div>
-
         {/* Mobile Menu Button */}
         <button
           onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
