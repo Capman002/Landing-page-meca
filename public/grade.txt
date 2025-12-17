@@ -1,0 +1,303 @@
+17/12/2025, 09:03                                              Sistema Integrado de Gestão de Atividades Acadêmicas
+
+
+
+
+                                                          Ministério da Educação
+                                             Secretaria de Educação Profissional e Tecnológica
+                                                       Instituto Federal Catarinense
+
+                                                             Emitido em 17/12/2025 09:03
+
+
+                                                    Dados da Estrutura Curricular
+                                                                 Código: EM052023
+                                                                            ENGENHARIA MECATRÔNICA - RIO DO SUL -
+                                                       Matriz Curricular:
+                                                                            BACHARELADO - Presencial - MTN
+                                              Unidade de Vinculação: CAMPUS RIO DO SUL (11.01.05)
+                                      Município de funcionamento: RIO DO SUL - SC
+                            Período Letivo de Entrada em Vigor: 2023 . 1
+           Prazos e Cargas Horárias
+                                                Carga Horária Mínima: 3780h
+                                                             Carga Horária Obrigatória
+                                              Subtotal de CH de Aula: 3285h
+                                      Subtotal de CH de Orientação
+                                                                   295h
+                                          Acadêmica/Profissional:
+                                                                   Total: 3580h
+                                   Carga Horária Optativa Mínima: 120h
+                          Carga Horária Complementar Mínima: 80h
+                       Carga Horária Obrigatória de Atividade
+                                                               0h
+                                       Acadêmica Específica:
+                       Carga Horária Máxima de Componentes
+                                                               1485h
+                                                     Eletivos:
+                    Carga Horária Máxima por Período Letivo: 540h
+
+                        Prazo Para Conclusão (em semestres): Mínimo: 10                  Médio: 10     Máximo: 15
+
+            Componentes Optativos
+            Componente Curricular                                                   CH Detalhada           Tipo         Natureza
+           EMB0550 ASPECTOS DE PROCESSOS DE INJEÇÃO - 60h                           60h Aula               DISCIPLINA   OPTATIVO
+
+                        AUTOMAÇÃO DOS PROCESSOS DE SOLDAGEM -
+           EMB0555                                                                  60h Aula               DISCIPLINA   OPTATIVO
+                        60h
+           EMB0556 MANUFATURA ASSISTIDA POR COMPUTADOR - 60h 60h Aula                                      DISCIPLINA   OPTATIVO
+
+           EMB0557 ENGENHARIA DE PRECISÃO - 60h                                     60h Aula               DISCIPLINA   OPTATIVO
+
+           EMB0558 TÓPICOS AVANÇADOS EM CONTROLE - 60h                              60h Aula               DISCIPLINA   OPTATIVO
+
+                        DESENVOLVIMENTO DE MÁQUINAS-FERRAMENTAS
+           EMB0559                                              60h Aula                                   DISCIPLINA   OPTATIVO
+                        CNC - 60h
+           EMB0560 MEDIÇÃO POR COORDENADAS - 60h                                    60h Aula               DISCIPLINA   OPTATIVO
+
+                        MANUFATURA ADITIVA E FABRICAÇÃO RÁPIDA -
+           EMB0561                                                                  60h Aula               DISCIPLINA   OPTATIVO
+                        60h
+                        INTEGRAÇÃO E TROCA DE DADOS CAD/CAE/CAM -
+           EMB0562                                                60h Aula                                 DISCIPLINA   OPTATIVO
+                        60h
+           EMB0563 SISTEMAS DE VISÃO - 60h                                          60h Aula               DISCIPLINA   OPTATIVO
+
+           EMB0564 FUNDAMENTOS EM FÍSICA MODERNA - 60h                              60h Aula               DISCIPLINA   OPTATIVO
+
+                        ASPECTOS DE SEGURANÇA EM ELETRICIDADE -
+           EMB0565                                                                  60h Aula               DISCIPLINA   OPTATIVO
+                        60h
+                        DESENVOLVIMENTO DE TÉCNICAS AVANÇADAS DE
+           EMB0566                                               60h Aula                                  DISCIPLINA   OPTATIVO
+                        REVESTIMENTO METÁLICO POR SOLDAGEM - 60h
+                   MONITORAÇÃO, AUTOMAÇÃO, CONTROLE E
+           EMB0567 ENSAIOS NÃO DESTRUTIVOS PARA PROCESSOS                           60h Aula               DISCIPLINA   OPTATIVO
+                   DE SOLDAGEM - 60h
+                        PROCESSOS DE SOLDAGEM A ARCO VOLTAICO -
+           EMB0568                                                                  60h Aula               DISCIPLINA   OPTATIVO
+                        60h
+           EMB0569 ENGENHARIA DE SOFTWARE I - 75h                                   75h Aula               DISCIPLINA   OPTATIVO
+
+
+https://sig.ifc.edu.br/sigaa/graduacao/curriculo/lista.jsf                                                                         1/4
+17/12/2025, 09:03                                            Sistema Integrado de Gestão de Atividades Acadêmicas
+
+           EMB0570 ENGENHARIA DE SOFTWARE II - 75h                                75h Aula               DISCIPLINA   OPTATIVO
+
+           EMB0571 INTELIGÊNCIA ARTIFICIAL - 75h                                  75h Aula               DISCIPLINA   OPTATIVO
+
+           EMB0572 BANCO DE DADOS I - 75h                                         75h Aula               DISCIPLINA   OPTATIVO
+
+           EMB0573 SISTEMAS OPERACIONAIS - 75h                                    75h Aula               DISCIPLINA   OPTATIVO
+
+           EMB0574 INTERFACE HOMEM-MÁQUINA - 75h                                  75h Aula               DISCIPLINA   OPTATIVO
+
+           EMB0575 SISTEMAS DISTRIBUÍDOS - 75h                                    75h Aula               DISCIPLINA   OPTATIVO
+
+           EMB0576 LIBRAS I - 60h                                                 60h Aula               DISCIPLINA   OPTATIVO
+
+           EMB0577 ÉTICA E BIOÉTICA - 60h                                         60h Aula               DISCIPLINA   OPTATIVO
+
+           EMB0582 MOTORES DE COMBUSTÃO INTERNA - 60h                             60h Aula               DISCIPLINA   OPTATIVO
+
+           EMB0583 TÓPICOS ESPECIAIS EM MECATRÔNICA - 60h                         60h Aula               DISCIPLINA   OPTATIVO
+
+           EMB0584 ENGENHARIA CRIATIVA - 60h                                      60h Aula               DISCIPLINA   OPTATIVO
+
+                        FUNDAMENTOS DE FÍSICA EM ÓPTICA E ONDAS
+           EMB0585                                                                60h Aula               DISCIPLINA   OPTATIVO
+                        ELETROMAGNÉTICAS - 60h
+            CH Total: 1785h
+            Componentes Complementares
+            Componente Curricular                                                 CH Detalhada           Tipo         Natureza
+                                                                                                         ATIVIDADE
+                        ATIVIDADES CURRICULARES COMPLEMENTARES -
+           EMB0500                                               80h Orientação         INTEGRADORA COMPLEMENTAR
+                        80h                                      Acadêmica/Profissional DE FORMAÇÃO
+            CH Total: 80h
+            1º Nível
+            Componente Curricular                                                 CH Detalhada           Tipo         Natureza
+           EMB0501 INTRODUÇÃO AO CÁLCULO - 60h                                    60h Aula               DISCIPLINA   OBRIGATORIO
+
+           EMB0502 DESENHO TÉCNICO - 45h                                          45h Aula               DISCIPLINA   OBRIGATORIO
+
+           EMB0503 GEOMETRIA ANALÍTICA - 60h                                      60h Aula               DISCIPLINA   OBRIGATORIO
+
+           EMB0504 METODOLOGIA CIENTÍFICA - 30h                                   30h Aula               DISCIPLINA   OBRIGATORIO
+
+           EMB0505 FUNDAMENTOS DE QUÍMICA - 60h                                   60h Aula               DISCIPLINA   OBRIGATORIO
+
+                        INTRODUÇÃO A ENGENHARIA MECATRÔNICA -
+           EMB0506                                                                30h Aula               DISCIPLINA   OBRIGATORIO
+                        30h
+                        PROJETO INTEGRADO DE ENSINO, PESQUISA E
+           EMB0507                                                                60h Aula               DISCIPLINA   OBRIGATORIO
+                        EXTENSÃO I - 60h
+            CH Total: 345h
+            2º Nível
+            Componente Curricular                                                 CH Detalhada           Tipo         Natureza
+           EMB0508 CÁLCULO I - 60h                                                60h Aula               DISCIPLINA   OBRIGATORIO
+
+           EMB0509 FUNDAMENTOS DE FÍSICA EM MECÂNICA - 75h                        75h Aula               DISCIPLINA   OBRIGATORIO
+
+           EMB0510 ÁLGEBRA LINEAR - 60h                                           60h Aula               DISCIPLINA   OBRIGATORIO
+
+           EMB0511 ALGORITMOS - 90h                                               90h Aula               DISCIPLINA   OBRIGATORIO
+
+           EMB0512 LÓGICA DE PROGRAMAÇÃO APLICADA - 30h                           30h Aula               DISCIPLINA   OBRIGATORIO
+
+           EMB0513 ENGENHARIA E SUSTENTABILIDADE - 30h                            30h Aula               DISCIPLINA   OBRIGATORIO
+
+           EMB0514 TECNOLOGIA E SOCIEDADE - 30h                                   30h Aula               DISCIPLINA   OBRIGATORIO
+
+            CH Total: 375h
+            3º Nível
+            Componente Curricular                                                 CH Detalhada           Tipo         Natureza
+           EMB0515 CÁLCULO II - 60h                                               60h Aula               DISCIPLINA   OBRIGATORIO
+
+                   FUNDAMENTOS DE FÍSICA EM TERMODINÂMICA E
+           EMB0516                                          75h Aula                                     DISCIPLINA   OBRIGATORIO
+                   ONDAS - 75h
+           EMB0517 CIÊNCIA E TECNOLOGIA DOS MATERIAIS - 45h                       45h Aula               DISCIPLINA   OBRIGATORIO
+
+           EMB0518 ESTATÍSTICA E PROBABILIDADE - 60h                              60h Aula               DISCIPLINA   OBRIGATORIO
+
+           EMB0519 METROLOGIA E INSTRUMENTAÇÃO - 75h                              75h Aula               DISCIPLINA   OBRIGATORIO
+
+           EMB0520 PROGRAMAÇÃO I - 30h                                            30h Aula               DISCIPLINA   OBRIGATORIO
+
+                        FUNDAMENTOS MECÂNICOS PARA MECATRÔNICA
+           EMB0521                                                                30h Aula               DISCIPLINA   OBRIGATORIO
+                        - 30h
+            CH Total: 375h
+            4º Nível
+
+https://sig.ifc.edu.br/sigaa/graduacao/curriculo/lista.jsf                                                                          2/4
+17/12/2025, 09:03                                            Sistema Integrado de Gestão de Atividades Acadêmicas
+
+            Componente Curricular                                                 CH Detalhada           Tipo         Natureza
+           EMB0522 CÁLCULO III - 60h                                              60h Aula               DISCIPLINA   OBRIGATORIO
+
+                        FUNDAMENTOS DA FÍSICA EM ELETRICIDADE -
+           EMB0523                                                                75h Aula               DISCIPLINA   OBRIGATORIO
+                        75h
+           EMB0524 ERGONOMIA E SEGURANÇA DO TRABALHO - 30h                        30h Aula               DISCIPLINA   OBRIGATORIO
+
+           EMB0525 ELETRICIDADE E INSTALAÇÕES ELÉTRICAS - 75h                     75h Aula               DISCIPLINA   OBRIGATORIO
+
+           EMB0526 PROCESSOS DE FABRICAÇÃO I - 75h                                75h Aula               DISCIPLINA   OBRIGATORIO
+
+           EMB0527 PROGRAMAÇÃO II - 45h                                           45h Aula               DISCIPLINA   OBRIGATORIO
+
+            CH Total: 360h
+            5º Nível
+            Componente Curricular                                                 CH Detalhada           Tipo         Natureza
+           EMB0528 ANÁLISE DE CIRCUITOS ELÉTRICOS - 75h                           75h Aula               DISCIPLINA   OBRIGATORIO
+
+                        DESENHO MECÂNICO ASSISTIDO POR
+           EMB0529                                                                75h Aula               DISCIPLINA   OBRIGATORIO
+                        COMPUTADOR - 75h
+           EMB0530 ELEMENTOS DE MÁQUINA - 75h                                     75h Aula               DISCIPLINA   OBRIGATORIO
+
+           EMB0531 PROCESSOS DE FABRICAÇÃO II - 75h                               75h Aula               DISCIPLINA   OBRIGATORIO
+
+                        PROJETO INTEGRADO DE ENSINO, PESQUISA E
+           EMB0532                                                                75h Aula               DISCIPLINA   OBRIGATORIO
+                        EXTENSÃO II - 75h
+            CH Total: 375h
+            6º Nível
+            Componente Curricular                                                 CH Detalhada           Tipo         Natureza
+           EMB0533 ELETRÔNICA DIGITAL I - 75h                                     75h Aula               DISCIPLINA   OBRIGATORIO
+
+                        ELETRÔNICA ANALÓGICA E SIMULAÇÃO DE
+           EMB0534                                                                105h Aula              DISCIPLINA   OBRIGATORIO
+                        CIRCUITOS - 105h
+           EMB0535 PROJETO DE MECANISMOS - 75h                                    75h Aula               DISCIPLINA   OBRIGATORIO
+
+           EMB0536 DESENVOLVIMENTO DE PRODUTOS - 45h                              45h Aula               DISCIPLINA   OBRIGATORIO
+
+                   PROJETO INTEGRADO DE ENSINO, PESQUISA E
+           EMB0537                                                                75h Aula               DISCIPLINA   OBRIGATORIO
+                   EXTENSÃO III - 75h
+            CH Total: 375h
+            7º Nível
+            Componente Curricular                                                 CH Detalhada           Tipo         Natureza
+           EMB0538 ELETRÔNICA DIGITAL II - 75h                                    75h Aula               DISCIPLINA   OBRIGATORIO
+
+                   MÁQUINAS E ACIONAMENTOS ELETROMECÂNICOS
+           EMB0539                                         75h Aula                                      DISCIPLINA   OBRIGATORIO
+                   - 75h
+           EMB0540 INFORMÁTICA INDUSTRIAL I - 75h                                 75h Aula               DISCIPLINA   OBRIGATORIO
+
+           EMB0541 CONTROLE DE PROCESSOS - 75h                                    75h Aula               DISCIPLINA   OBRIGATORIO
+
+                        PROJETO INTEGRADO DE ENSINO, PESQUISA E
+           EMB0542                                                                75h Aula               DISCIPLINA   OBRIGATORIO
+                        EXTENSÃO IV - 75h
+            CH Total: 375h
+            8º Nível
+            Componente Curricular                                                 CH Detalhada           Tipo         Natureza
+           EMB0543 SISTEMAS HIDRÁULICOS E PNEUMÁTICOS - 75h                       75h Aula               DISCIPLINA   OBRIGATORIO
+
+           EMB0544 SISTEMAS EMBARCADOS - 75h                                      75h Aula               DISCIPLINA   OBRIGATORIO
+
+           EMB0545 GESTÃO E INOVAÇÃO PARA MECATRÔNICA - 75h                       75h Aula               DISCIPLINA   OBRIGATORIO
+
+           EMB0546 INFORMÁTICA INDUSTRIAL II - 75h                                75h Aula               DISCIPLINA   OBRIGATORIO
+
+                        PROJETO INTEGRADO DE ENSINO PESQUISA E
+           EMB0547                                                                75h Aula               DISCIPLINA   OBRIGATORIO
+                        EXTENSÃO V - 75h
+            CH Total: 375h
+            9º Nível
+            Componente Curricular                                                 CH Detalhada           Tipo         Natureza
+           EMB0548 COMANDO NUMÉRICO COMPUTADORIZADO - 75h                         75h Aula               DISCIPLINA   OBRIGATORIO
+
+           EMB0549 ROBÓTICA INDUSTRIAL - 75h                                      75h Aula               DISCIPLINA   OBRIGATORIO
+
+           EMB0551 TRABALHO DE CONCLUSÃO DE CURSO I - 30h                         30h Aula               DISCIPLINA   OBRIGATORIO
+
+           EMB0552 GESTÃO DA MANUTENÇÃO - 75h                                     75h Aula               DISCIPLINA   OBRIGATORIO
+
+
+
+
+https://sig.ifc.edu.br/sigaa/graduacao/curriculo/lista.jsf                                                                          3/4
+17/12/2025, 09:03                                            Sistema Integrado de Gestão de Atividades Acadêmicas
+
+                        PROJETO INTEGRADO DE ENSINO, PESQUISA E
+           EMB0553                                                                75h Aula               DISCIPLINA    OBRIGATORIO
+                        EXTENSÃO VI - 75h
+
+           EMB0579 ESTÁGIO CURRICULAR SUPERVISIONADO - 180h                       180h Orientação        ESTÁGIO       OBRIGATORIO
+                                                                                  Acadêmica/Profissional
+            CH Total: 510h
+            10º Nível
+            Componente Curricular                                                 CH Detalhada           Tipo          Natureza
+                                                                                                         TRABALHO DE
+           EMB0554 TRABALHO DE CONCLUSÃO DE CURSO II - 115h                       115h Orientação        CONCLUSÃO     OBRIGATORIO
+                                                                                  Acadêmica/Profissional DE CURSO
+            CH Total: 115h
+
+
+
+
+                                                                    ATENÇÃO
+                 Para verificar a autenticidade deste documento acesse https://sig.ifc.edu.br/sigaa/documentos/
+                   informando o identificador 23857865, a data de emissão e o código de verificação e39b239292
+
+
+                                        Rua das Missões, 100 - Ponta Aguda - CEP 89051-000 - Blumenau - SC
+                                                       Endereço Eletrônico: https://ifc.edu.br/
+                                                              Telefone: (47) 3331-7800
+
+               SIGAA | Diretoria de Tecnologia da Informação - (47) 3331-7800 | Copyright © 2006-2025 - UFRN - jboss-sigaa-
+                                                          05.sig.ifc.edu.br.sigaa05
+
+
+
+
+https://sig.ifc.edu.br/sigaa/graduacao/curriculo/lista.jsf                                                                           4/4
+
